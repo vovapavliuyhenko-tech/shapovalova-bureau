@@ -1,0 +1,26 @@
+#rec9094299301 .t390__wrapper{padding:0}
+#rec9094299301 .t-popup__container{max-width:920px;width:100%}
+#bureau-selection{white-space:pre-line;margin:12px auto 22px;line-height:1.4}
+#rec6942547301 .t-catalog__card__mediawrapper{cursor:pointer}
+#rec6942547301 .t-catalog__card__bgimg{background-size:cover}
+#rec7061895001 #bureau-selection{font-size:15px;max-width:35em;padding-inline:12px}
+@media(max-width:359px){
+ #rec6741542401 [data-elem-id="1796924195760000010"],
+ #rec7102599701 .tn-elem[data-elem-type=text],
+ #rec6961128901 .tn-elem[data-elem-type=text],
+ #rec6962081601 .tn-elem[data-elem-type=text]{max-width:calc(100vw - 20px)}
+ #rec6743864201 :is([data-elem-id="1796920949459"],[data-elem-id="1796923914187000008"]){max-width:calc(100vw - 20px);translate:calc((360px - 100vw)/2) 0}
+ #rec6962081601 .tn-elem[data-elem-type=text] div.tn-atom{max-width:calc(100vw - 50px)}
+ #rec6945640001 .tn-elem[data-elem-type=text]{max-width:calc(50vw - 55px)}
+}
+#rec9094299301 .t390__wrapper{overflow:hidden}
+#rec9094299301 #bureau-image{cursor:zoom-in}
+#rec9094299301 #bureau-image.enlarged{width:300%!important;max-width:none;margin-left:-100%;cursor:zoom-out}
+#rec6962081601 .bureau-contact{position:absolute;bottom:22px;width:100%;text-align:center;z-index:5;font:14px var(--t-text-font,Arial);color:white}
+#rec6962081601 .bureau-contact a{color:inherit;text-decoration:underline}
+@media(max-width:359px){
+ #rec7102599701 .tn-elem[data-elem-type=text],
+ #rec6962081601 .tn-elem[data-elem-type=text],
+ #rec6943072101 :is([data-elem-id="1797444520934000001"],[data-elem-id="1797444548371000002"]){max-width:calc(100vw - 60px)}
+ #rec6962081601 .tn-elem[data-elem-type=text] .tn-atom{max-width:calc(100vw - 60px)!important}
+}

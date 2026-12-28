@@ -24,3 +24,20 @@
  #rec6943072101 :is([data-elem-id="1797444520934000001"],[data-elem-id="1797444548371000002"]){max-width:calc(100vw - 60px)}
  #rec6962081601 .tn-elem[data-elem-type=text] .tn-atom{max-width:calc(100vw - 60px)!important}
 }
+#wedding-calendar{font:16px/1.25 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#301f24;background:#fff;border:0;border-radius:22px;width:min(384px,calc(100vw - 20px));max-width:none;box-sizing:border-box;padding:12px;max-height:92dvh;overflow:auto;overscroll-behavior:contain;margin:auto}
+#wedding-calendar::backdrop{background:rgba(26,12,16,.32)}
+#wedding-calendar :is(button,select){border:none;background:none;font:inherit;color:#711f39;cursor:pointer;margin:0;padding:0;min-height:42px}
+#wedding-calendar :disabled{color:#b9b5b6;cursor:default}
+#wedding-calendar header,#wedding-calendar .months{display:flex;align-items:center;justify-content:space-between;padding:0 6px}
+#wedding-calendar header{border-bottom:1px solid #eee8ea;padding-bottom:7px;font-size:15px}
+#wedding-calendar [data-done],#wedding-calendar select{font-weight:600}
+#wedding-calendar .months{justify-content:start;gap:8px;margin:6px 0}
+#wedding-calendar .months button{width:42px;font:30px/1 Arial}
+#wedding-calendar .months button:first-of-type{margin-left:auto}
+#wedding-calendar .days,#wedding-calendar .week{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;justify-items:center}
+#wedding-calendar .week{color:#83767a;font-size:13px;margin:6px 0}
+#wedding-calendar .days button{width:100%;max-width:44px;aspect-ratio:1;min-height:0;border-radius:50%;font-size:17px}
+#wedding-calendar .days button:enabled:hover{background:#f6edef}
+#wedding-calendar .days button[aria-pressed=true]:enabled{background:#43111d;color:white}
+#wedding-calendar output{display:block;text-align:center;padding:12px 0 4px;color:#685960;font-size:14px}
+@media(max-width:500px){#wedding-calendar{margin:auto auto 10px;padding-bottom:max(14px,env(safe-area-inset-bottom))}}

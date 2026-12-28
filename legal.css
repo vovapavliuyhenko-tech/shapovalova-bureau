@@ -1,0 +1,12 @@
+@font-face{font-family:Felidae;src:url(./media/4085c5fb74c3.woff);font-display:swap}
+@font-face{font-family:InterTight;src:url(./media/fd96c1d4ab34.woff);font-display:swap}
+body{margin:0 auto;width:min(760px,89%);background:#fbfaf8;color:#362822;font:17px/1.53 InterTight,Arial,sans-serif;overflow-wrap:anywhere}
+nav,footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:24px 0;border-bottom:1px solid #43111d38}
+nav a:first-child{font:26px Felidae,serif;text-decoration:none}
+footer{margin-top:48px;border-top:1px solid #43111d38;border-bottom:none}
+h1,h2{font:normal clamp(34px,6vw,62px)/1.04 Felidae,serif;color:#43111d;margin:1em 0 .45em}
+h2{font-size:clamp(28px,4vw,36px);margin-top:1.35em}
+a{color:#43111d;text-underline-offset:3px}
+p{margin:.75em 0}
+.note{padding:16px 0;border-block:1px solid #43111d38;color:#621f31}
+@media(max-width:480px){body{font-size:16px}nav,footer{font-size:15px}}
